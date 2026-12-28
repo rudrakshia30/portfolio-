@@ -137,6 +137,6 @@ It motivates me to build and share more projects.
 **Rudrakshi Agarwal**
 
 B.Tech Computer Science & Engineering  
-Aspiring Software & AI Engineer
+
 
 ---
